@@ -1,0 +1,21 @@
+body{
+    background-image: url(raju1.jpg);
+    background-repeat: no-repeat;
+    background-size: 5790px 3000px;
+}
+form{
+    border: solid;
+    width: 900px;
+    margin-left: 50%;
+    margin-top: 5%;
+    font-size: xx-large;
+}
+label{
+    font-size: 35px;
+    font-style: italic;
+}
+input{
+    height: 30px;
+    width: 270px;
+    border-radius: 10%;
+}

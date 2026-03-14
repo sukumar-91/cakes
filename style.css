@@ -1,0 +1,28 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    background-image: url(pizza.jpg);
+    background-repeat: no-repeat;
+    background-size:  1990px;
+}
+#text2{
+    color: aqua;
+    font-size: 80px;
+    margin-left: 70px;
+}
+button{
+    height: 60px;
+    width: 80px;
+    background-color: white;
+
+}
+button a{
+    color: rgb(237, 232, 243);
+    font-size: 15px;
+    text-decoration: solid;
+}
+button:hover{
+    background-color: rgb(237, 221, 232);
+}
